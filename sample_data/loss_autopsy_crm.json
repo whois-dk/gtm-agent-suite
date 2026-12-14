@@ -1,0 +1,76 @@
+{
+  "shipped_changelog": [
+    {
+      "title": "SOC 2 Type II + Zero-Data-Retention Enterprise Architecture",
+      "shipped_date": "2026-08-15",
+      "tags": ["soc2_zero_retention"],
+      "keywords": ["soc 2", "soc2", "zero-retention", "security review"]
+    },
+    {
+      "title": "Native Okta SSO + Snowflake & HubSpot Bi-Directional Sync",
+      "shipped_date": "2026-10-01",
+      "tags": ["enterprise_integrations"],
+      "keywords": ["okta", "sso", "snowflake", "hubspot", "salesforce"]
+    },
+    {
+      "title": "Multi-Entity Portfolio Rollup & Automated LP Compliance Exports",
+      "shipped_date": "2026-11-05",
+      "tags": ["roadmap_feature"],
+      "keywords": ["multi-entity", "bulk export", "custom report"]
+    }
+  ],
+  "closed_lost_deals": [
+    {
+      "deal_name": "Alder Ridge PE — Enterprise Privacy",
+      "account": "Alder Ridge Private Equity",
+      "champion_name": "Marcus Vance",
+      "acv_usd": 160000,
+      "closed_lost_date": "2026-03-01",
+      "crm_closed_lost_reason": "Timing",
+      "competitor_won": "DeleteMe Enterprise",
+      "competitor_term_months": 12,
+      "final_call_notes": "Loved the product, but InfoSec blocked sign-off because we did not have SOC 2 Type II or zero-retention AI attestation yet. Signed a 1-year stopgap with DeleteMe Enterprise.",
+      "last_email": "Let's circle back next year once timing is better.",
+      "recent_trigger": "Appointed new CISO in November 2026 + closed $1.8B Fund V"
+    },
+    {
+      "deal_name": "Kestrel Family Office — OSINT Monitoring",
+      "account": "Kestrel Multi-Family Office",
+      "champion_name": "Elena Rostova",
+      "acv_usd": 95000,
+      "closed_lost_date": "2026-02-10",
+      "crm_closed_lost_reason": "Price",
+      "competitor_won": "Kanary Pro",
+      "competitor_term_months": 12,
+      "final_call_notes": "Pricing was actually fine, but IT refused to deploy without native Okta SSO and Snowflake audit log integration.",
+      "last_email": "Going another direction on budget for now.",
+      "recent_trigger": "Kanary announced 25% enterprise renewal price hike"
+    },
+    {
+      "deal_name": "Summit CRE Partners — Portfolio Shield",
+      "account": "Summit CRE Partners",
+      "champion_name": "Devon Brooks",
+      "acv_usd": 120000,
+      "closed_lost_date": "2026-04-05",
+      "crm_closed_lost_reason": "No Decision",
+      "competitor_won": "Status Quo",
+      "competitor_term_months": 12,
+      "final_call_notes": "Needed multi-entity portfolio rollup and bulk export for 14 regional property funds before CFO would approve.",
+      "last_email": "Putting this on ice for Q2.",
+      "recent_trigger": ""
+    },
+    {
+      "deal_name": "Bluewater Advisors — Basic Tier",
+      "account": "Bluewater Wealth Advisors",
+      "champion_name": "Chris Park",
+      "acv_usd": 38000,
+      "closed_lost_date": "2026-09-15",
+      "crm_closed_lost_reason": "Budget",
+      "competitor_won": "None",
+      "competitor_term_months": 12,
+      "final_call_notes": "Company-wide budget freeze and reorg after CFO departure.",
+      "last_email": "No spend approved until next fiscal year.",
+      "recent_trigger": ""
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "seller_product": "AegisOSINT AI",
+  "accounts_evaluated": 4,
+  "tier_1_count": 2,
+  "ranked_accounts": [
+    {
+      "account": "Northstar Credit Partners",
+      "domain": "northstarcredit.com",
+      "vertical": "Private Credit / Hedge Fund",
+      "target_persona": "Chief Compliance Officer / Managing Partner",
+      "arbitrage_score": 100,
+      "tier": "TIER_1_STRIKE_NOW",
+      "signal_categories": [
+        "MANUAL_WORKFLOW_BLEED",
+        "EXECUTIVE_PRIVACY_EXPOSURE",
+        "LEGACY_TECH_DEBT",
+        "REGULATORY_PRESSURE"
+      ],
+      "smoking_gun_quotes": [
+        "[Job Req \u2014 Senior Compliance & Risk Associate] \"Will manually audit and track executive privacy exposure, data broker listings, and impersonation alerts across 18 portfolio company executives using Excel-based logs.\"",
+        "[SEC Form ADV Part 2A Filing] \"Firm notes heightened cyber threat and regulatory scrutiny around personal data protection during upcoming SEC examination cycles for newly launched Fund IV.\""
+      ],
+      "commodity_noise_filtered": [
+        "raised funding",
+        "general hiring"
+      ],
+      "email_1_pov": "Subject: Northstar Credit Partners \u2014 quick observation from public filings\n\n[First Name] \u2014 noticed something specific while reviewing Northstar Credit Partners: [Job Req \u2014 Senior Compliance & Risk Associate] \"Will manually audit and track executive privacy exposure, data broker listings, and impersonation alerts across 18 portfolio company executives using Excel-based logs.\".\n\nPaired with [SEC Form ADV Part 2A Filing] \"Firm notes heightened cyber threat and regulatory scrutiny around personal data protection during upcoming SEC examination cycles for newly launched Fund IV.\", it looks like this is hitting your desk right now.\n\nTeams in your seat usually try to throw headcount at this before realizing AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount in under 30 days.\n\nOpen to seeing the exact 3-point benchmark we pulled for Northstar Credit Partners?",
+      "email_2_followup": "Re: Northstar Credit Partners \u2014 quick follow-up. Most Private Credit / Hedge Fund teams we speak with don't realize how fast this compounds until an audit or executive incident hits. Worth a 10-min teardown of what we found on northstarcredit.com?",
+      "cold_call_opener": "Hey [First Name], I know I'm catching you cold\u2014I was reading Job Req \u2014 Senior Compliance & Risk Associate for Northstar Credit Partners and noticed the manual bottleneck you're hiring/disclosing around. Got 27 seconds to tell you why I called?",
+      "linkedin_dm": "Saw the recent signal at Northstar Credit Partners (MANUAL_WORKFLOW_BLEED, EXECUTIVE_PRIVACY_EXPOSURE). Put together a 2-min teardown on how AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount\u2014happy to send it over, no pitch."
+    },
+    {
+      "account": "Crestview Multifamily Capital",
+      "domain": "crestviewre.com",
+      "vertical": "Institutional CRE / PropTech",
+      "target_persona": "VP of Operations / CFO",
+      "arbitrage_score": 99,
+      "tier": "TIER_1_STRIKE_NOW",
+      "signal_categories": [
+        "MANUAL_WORKFLOW_BLEED",
+        "LEGACY_TECH_DEBT",
+        "EXPANSION_COMPLEXITY",
+        "BUDGET_HOLDER_HIRING"
+      ],
+      "smoking_gun_quotes": [
+        "[Job Req \u2014 Revenue Operations Lead] \"Seeking builder to replace legacy spreadsheet-driven market comps and manually reconcile 40+ fragmented property data feeds across 22,000 units.\"",
+        "[Leadership Announcement] \"Appointed first Head of Security & IT to modernize siloed data infrastructure ahead of rapid growth and Q1 acquisitions.\""
+      ],
+      "commodity_noise_filtered": [
+        "press release"
+      ],
+      "email_1_pov": "Subject: Crestview Multifamily Capital \u2014 quick observation from public filings\n\n[First Name] \u2014 noticed something specific while reviewing Crestview Multifamily Capital: [Job Req \u2014 Revenue Operations Lead] \"Seeking builder to replace legacy spreadsheet-driven market comps and manually reconcile 40+ fragmented property data feeds across 22,000 units.\".\n\nPaired with [Leadership Announcement] \"Appointed first Head of Security & IT to modernize siloed data infrastructure ahead of rapid growth and Q1 acquisitions.\", it looks like this is hitting your desk right now.\n\nTeams in your seat usually try to throw headcount at this before realizing AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount in under 30 days.\n\nOpen to seeing the exact 3-point benchmark we pulled for Crestview Multifamily Capital?",
+      "email_2_followup": "Re: Crestview Multifamily Capital \u2014 quick follow-up. Most Institutional CRE / PropTech teams we speak with don't realize how fast this compounds until an audit or executive incident hits. Worth a 10-min teardown of what we found on crestviewre.com?",
+      "cold_call_opener": "Hey [First Name], I know I'm catching you cold\u2014I was reading Job Req \u2014 Revenue Operations Lead for Crestview Multifamily Capital and noticed the manual bottleneck you're hiring/disclosing around. Got 27 seconds to tell you why I called?",
+      "linkedin_dm": "Saw the recent signal at Crestview Multifamily Capital (MANUAL_WORKFLOW_BLEED, LEGACY_TECH_DEBT). Put together a 2-min teardown on how AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount\u2014happy to send it over, no pitch."
+    },
+    {
+      "account": "Vanguardia Law LLP",
+      "domain": "vanguardialaw.com",
+      "vertical": "AmLaw 100 Law Firm",
+      "target_persona": "Chief Information Security Officer",
+      "arbitrage_score": 51,
+      "tier": "TIER_2_WARM_SEQUENCE",
+      "signal_categories": [
+        "EXECUTIVE_PRIVACY_EXPOSURE",
+        "REGULATORY_PRESSURE"
+      ],
+      "smoking_gun_quotes": [
+        "[Job Req \u2014 Privacy & InfoSec Manager] \"Manage partner doxxing response, PII exposure takedowns, and client compliance audit questionnaires across 140 equity partners.\""
+      ],
+      "commodity_noise_filtered": [
+        "company anniversary"
+      ],
+      "email_1_pov": "Subject: Vanguardia Law LLP \u2014 quick observation from public filings\n\n[First Name] \u2014 noticed something specific while reviewing Vanguardia Law LLP: [Job Req \u2014 Privacy & InfoSec Manager] \"Manage partner doxxing response, PII exposure takedowns, and client compliance audit questionnaires across 140 equity partners.\".\n\nTeams in your seat usually try to throw headcount at this before realizing AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount in under 30 days.\n\nOpen to seeing the exact 3-point benchmark we pulled for Vanguardia Law LLP?",
+      "email_2_followup": "Re: Vanguardia Law LLP \u2014 quick follow-up. Most AmLaw 100 Law Firm teams we speak with don't realize how fast this compounds until an audit or executive incident hits. Worth a 10-min teardown of what we found on vanguardialaw.com?",
+      "cold_call_opener": "Hey [First Name], I know I'm catching you cold\u2014I was reading Job Req \u2014 Privacy & InfoSec Manager for Vanguardia Law LLP and noticed the manual bottleneck you're hiring/disclosing around. Got 27 seconds to tell you why I called?",
+      "linkedin_dm": "Saw the recent signal at Vanguardia Law LLP (EXECUTIVE_PRIVACY_EXPOSURE, REGULATORY_PRESSURE). Put together a 2-min teardown on how AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount\u2014happy to send it over, no pitch."
+    },
+    {
+      "account": "Harborline Logistics",
+      "domain": "harborlinelogistics.io",
+      "vertical": "Mid-Market Logistics",
+      "target_persona": "Director of IT",
+      "arbitrage_score": 0,
+      "tier": "TIER_3_MONITOR",
+      "signal_categories": [],
+      "smoking_gun_quotes": [],
+      "commodity_noise_filtered": [
+        "raised funding",
+        "press release"
+      ],
+      "email_1_pov": "Subject: Harborline Logistics \u2014 quick observation from public filings\n\n[First Name] \u2014 noticed something specific while reviewing Harborline Logistics: [Public Footprint] Harborline Logistics operational expansion.\n\nTeams in your seat usually try to throw headcount at this before realizing AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount in under 30 days.\n\nOpen to seeing the exact 3-point benchmark we pulled for Harborline Logistics?",
+      "email_2_followup": "Re: Harborline Logistics \u2014 quick follow-up. Most Mid-Market Logistics teams we speak with don't realize how fast this compounds until an audit or executive incident hits. Worth a 10-min teardown of what we found on harborlinelogistics.io?",
+      "cold_call_opener": "Hey [First Name], I know I'm catching you cold\u2014I was reading Public Footprint for Harborline Logistics and noticed the manual bottleneck you're hiring/disclosing around. Got 27 seconds to tell you why I called?",
+      "linkedin_dm": "Saw the recent signal at Harborline Logistics (growth). Put together a 2-min teardown on how AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount\u2014happy to send it over, no pitch."
+    }
+  ],
+  "clay_webhook_payload": {
+    "source_agent": "SignalArbitrage",
+    "generated_at": "2026-12-14T06:12:53.182756+00:00",
+    "record_count": 4,
+    "records": [
+      {
+        "account": "Northstar Credit Partners",
+        "domain": "northstarcredit.com",
+        "vertical": "Private Credit / Hedge Fund",
+        "target_persona": "Chief Compliance Officer / Managing Partner",
+        "arbitrage_score": 100,
+        "tier": "TIER_1_STRIKE_NOW",
+        "signal_categories": [
+          "MANUAL_WORKFLOW_BLEED",
+          "EXECUTIVE_PRIVACY_EXPOSURE",
+          "LEGACY_TECH_DEBT",
+          "REGULATORY_PRESSURE"
+        ],
+        "smoking_gun_quotes": [
+          "[Job Req \u2014 Senior Compliance & Risk Associate] \"Will manually audit and track executive privacy exposure, data broker listings, and impersonation alerts across 18 portfolio company executives using Excel-based logs.\"",
+          "[SEC Form ADV Part 2A Filing] \"Firm notes heightened cyber threat and regulatory scrutiny around personal data protection during upcoming SEC examination cycles for newly launched Fund IV.\""
+        ],
+        "commodity_noise_filtered": [
+          "raised funding",
+          "general hiring"
+        ],
+        "email_1_pov": "Subject: Northstar Credit Partners \u2014 quick observation from public filings\n\n[First Name] \u2014 noticed something specific while reviewing Northstar Credit Partners: [Job Req \u2014 Senior Compliance & Risk Associate] \"Will manually audit and track executive privacy exposure, data broker listings, and impersonation alerts across 18 portfolio company executives using Excel-based logs.\".\n\nPaired with [SEC Form ADV Part 2A Filing] \"Firm notes heightened cyber threat and regulatory scrutiny around personal data protection during upcoming SEC examination cycles for newly launched Fund IV.\", it looks like this is hitting your desk right now.\n\nTeams in your seat usually try to throw headcount at this before realizing AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount in under 30 days.\n\nOpen to seeing the exact 3-point benchmark we pulled for Northstar Credit Partners?",
+        "email_2_followup": "Re: Northstar Credit Partners \u2014 quick follow-up. Most Private Credit / Hedge Fund teams we speak with don't realize how fast this compounds until an audit or executive incident hits. Worth a 10-min teardown of what we found on northstarcredit.com?",
+        "cold_call_opener": "Hey [First Name], I know I'm catching you cold\u2014I was reading Job Req \u2014 Senior Compliance & Risk Associate for Northstar Credit Partners and noticed the manual bottleneck you're hiring/disclosing around. Got 27 seconds to tell you why I called?",
+        "linkedin_dm": "Saw the recent signal at Northstar Credit Partners (MANUAL_WORKFLOW_BLEED, EXECUTIVE_PRIVACY_EXPOSURE). Put together a 2-min teardown on how AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount\u2014happy to send it over, no pitch."
+      },
+      {
+        "account": "Crestview Multifamily Capital",
+        "domain": "crestviewre.com",
+        "vertical": "Institutional CRE / PropTech",
+        "target_persona": "VP of Operations / CFO",
+        "arbitrage_score": 99,
+        "tier": "TIER_1_STRIKE_NOW",
+        "signal_categories": [
+          "MANUAL_WORKFLOW_BLEED",
+          "LEGACY_TECH_DEBT",
+          "EXPANSION_COMPLEXITY",
+          "BUDGET_HOLDER_HIRING"
+        ],
+        "smoking_gun_quotes": [
+          "[Job Req \u2014 Revenue Operations Lead] \"Seeking builder to replace legacy spreadsheet-driven market comps and manually reconcile 40+ fragmented property data feeds across 22,000 units.\"",
+          "[Leadership Announcement] \"Appointed first Head of Security & IT to modernize siloed data infrastructure ahead of rapid growth and Q1 acquisitions.\""
+        ],
+        "commodity_noise_filtered": [
+          "press release"
+        ],
+        "email_1_pov": "Subject: Crestview Multifamily Capital \u2014 quick observation from public filings\n\n[First Name] \u2014 noticed something specific while reviewing Crestview Multifamily Capital: [Job Req \u2014 Revenue Operations Lead] \"Seeking builder to replace legacy spreadsheet-driven market comps and manually reconcile 40+ fragmented property data feeds across 22,000 units.\".\n\nPaired with [Leadership Announcement] \"Appointed first Head of Security & IT to modernize siloed data infrastructure ahead of rapid growth and Q1 acquisitions.\", it looks like this is hitting your desk right now.\n\nTeams in your seat usually try to throw headcount at this before realizing AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount in under 30 days.\n\nOpen to seeing the exact 3-point benchmark we pulled for Crestview Multifamily Capital?",
+        "email_2_followup": "Re: Crestview Multifamily Capital \u2014 quick follow-up. Most Institutional CRE / PropTech teams we speak with don't realize how fast this compounds until an audit or executive incident hits. Worth a 10-min teardown of what we found on crestviewre.com?",
+        "cold_call_opener": "Hey [First Name], I know I'm catching you cold\u2014I was reading Job Req \u2014 Revenue Operations Lead for Crestview Multifamily Capital and noticed the manual bottleneck you're hiring/disclosing around. Got 27 seconds to tell you why I called?",
+        "linkedin_dm": "Saw the recent signal at Crestview Multifamily Capital (MANUAL_WORKFLOW_BLEED, LEGACY_TECH_DEBT). Put together a 2-min teardown on how AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount\u2014happy to send it over, no pitch."
+      },
+      {
+        "account": "Vanguardia Law LLP",
+        "domain": "vanguardialaw.com",
+        "vertical": "AmLaw 100 Law Firm",
+        "target_persona": "Chief Information Security Officer",
+        "arbitrage_score": 51,
+        "tier": "TIER_2_WARM_SEQUENCE",
+        "signal_categories": [
+          "EXECUTIVE_PRIVACY_EXPOSURE",
+          "REGULATORY_PRESSURE"
+        ],
+        "smoking_gun_quotes": [
+          "[Job Req \u2014 Privacy & InfoSec Manager] \"Manage partner doxxing response, PII exposure takedowns, and client compliance audit questionnaires across 140 equity partners.\""
+        ],
+        "commodity_noise_filtered": [
+          "company anniversary"
+        ],
+        "email_1_pov": "Subject: Vanguardia Law LLP \u2014 quick observation from public filings\n\n[First Name] \u2014 noticed something specific while reviewing Vanguardia Law LLP: [Job Req \u2014 Privacy & InfoSec Manager] \"Manage partner doxxing response, PII exposure takedowns, and client compliance audit questionnaires across 140 equity partners.\".\n\nTeams in your seat usually try to throw headcount at this before realizing AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount in under 30 days.\n\nOpen to seeing the exact 3-point benchmark we pulled for Vanguardia Law LLP?",
+        "email_2_followup": "Re: Vanguardia Law LLP \u2014 quick follow-up. Most AmLaw 100 Law Firm teams we speak with don't realize how fast this compounds until an audit or executive incident hits. Worth a 10-min teardown of what we found on vanguardialaw.com?",
+        "cold_call_opener": "Hey [First Name], I know I'm catching you cold\u2014I was reading Job Req \u2014 Privacy & InfoSec Manager for Vanguardia Law LLP and noticed the manual bottleneck you're hiring/disclosing around. Got 27 seconds to tell you why I called?",
+        "linkedin_dm": "Saw the recent signal at Vanguardia Law LLP (EXECUTIVE_PRIVACY_EXPOSURE, REGULATORY_PRESSURE). Put together a 2-min teardown on how AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount\u2014happy to send it over, no pitch."
+      },
+      {
+        "account": "Harborline Logistics",
+        "domain": "harborlinelogistics.io",
+        "vertical": "Mid-Market Logistics",
+        "target_persona": "Director of IT",
+        "arbitrage_score": 0,
+        "tier": "TIER_3_MONITOR",
+        "signal_categories": [],
+        "smoking_gun_quotes": [],
+        "commodity_noise_filtered": [
+          "raised funding",
+          "press release"
+        ],
+        "email_1_pov": "Subject: Harborline Logistics \u2014 quick observation from public filings\n\n[First Name] \u2014 noticed something specific while reviewing Harborline Logistics: [Public Footprint] Harborline Logistics operational expansion.\n\nTeams in your seat usually try to throw headcount at this before realizing AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount in under 30 days.\n\nOpen to seeing the exact 3-point benchmark we pulled for Harborline Logistics?",
+        "email_2_followup": "Re: Harborline Logistics \u2014 quick follow-up. Most Mid-Market Logistics teams we speak with don't realize how fast this compounds until an audit or executive incident hits. Worth a 10-min teardown of what we found on harborlinelogistics.io?",
+        "cold_call_opener": "Hey [First Name], I know I'm catching you cold\u2014I was reading Public Footprint for Harborline Logistics and noticed the manual bottleneck you're hiring/disclosing around. Got 27 seconds to tell you why I called?",
+        "linkedin_dm": "Saw the recent signal at Harborline Logistics (growth). Put together a 2-min teardown on how AegisOSINT AI automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount\u2014happy to send it over, no pitch."
+      }
+    ]
+  }
+}

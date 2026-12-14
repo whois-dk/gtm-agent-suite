@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gtm-agent-suite"
+version = "1.0.0"
+description = "Four original, production-ready AI GTM agents: ShadowChampion, SignalArbitrage, DealMathEngine, and LossAutopsy."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+gtm-agents = "gtm_agents.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["gtm_agents*"]

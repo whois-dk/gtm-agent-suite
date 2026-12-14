@@ -1,0 +1,26 @@
+{
+  "hubspot_deal_id": "hs-deal-99412",
+  "deal_name": "Meridian Capital Partners — Executive Privacy & OSINT Shield",
+  "account": "Meridian Capital Partners ($4.2B AUM PE Firm)",
+  "acv_usd": 145000,
+  "stage": "proposal",
+  "seller_product": "AegisOSINT AI",
+  "value_prop": "automates executive PII removal across 450+ data brokers and flags impersonation threats in real time",
+  "stakeholders": [
+    {
+      "name": "Jordan Blake",
+      "title": "Director of Operations",
+      "role": "Operational Champion",
+      "engaged": true,
+      "champion_score": 0.85
+    },
+    {
+      "name": "Samira Patel",
+      "title": "Senior IT Analyst",
+      "role": "Technical Evaluator",
+      "engaged": true,
+      "champion_score": 0.45
+    }
+  ],
+  "latest_transcript": "Jordan: We loved the demo and the automated broker removal workflow looks way cleaner than what our current vendor does. Send me pricing and a deck and I'll share it with our Managing Partner and CFO next Monday. Also, our General Counsel and InfoSec lead will need to review any AI data-handling terms before we can sign, and we don't have a formal budget line item until Q2 unless we prove payback."
+}

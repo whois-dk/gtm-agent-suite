@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>CFO Business Case — Meridian Capital Partners</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --surface: #121826;
+    --border: #232d42;
+    --text: #e6ecf5;
+    --muted: #93a3bc;
+    --accent: #38bdf8;
+    --good: #34d399;
+    --warn: #fbbf24;
+    --risk: #f87171;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  header { margin-bottom: 24px; border-bottom: 1px solid var(--border); padding-bottom: 18px; }
+  h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin: 20px 0 26px;
+  }
+  .kpi {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .kpi-value { font-size: 22px; font-weight: 700; margin-top: 4px; color: var(--accent); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+  }
+  .card h2 { margin: 0 0 12px; font-size: 17px; color: #fff; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }
+  pre {
+    white-space: pre-wrap;
+    background: #0d1320;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #dbe7f7;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .pill-risk { background: rgba(248,113,113,0.16); color: var(--risk); }
+  .pill-warn { background: rgba(251,191,36,0.16); color: var(--warn); }
+  .pill-good { background: rgba(52,211,153,0.16); color: var(--good); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>CFO Business Case — Meridian Capital Partners</h1>
+      <div class="subtitle">AegisOSINT AI · 100% Deterministic Financial Engine (Zero Hallucinated Math)</div>
+    </header>
+    <div class="kpis"><div class="kpi">
+            <div class="kpi-label">Base 3-Yr NPV</div>
+            <div class="kpi-value">$665,028</div>
+        </div>
+<div class="kpi">
+            <div class="kpi-label">Payback Period</div>
+            <div class="kpi-value">5.7 mo</div>
+        </div>
+<div class="kpi">
+            <div class="kpi-label">3-Yr ROI</div>
+            <div class="kpi-value">190%</div>
+        </div>
+<div class="kpi">
+            <div class="kpi-label">Cost of Delay</div>
+            <div class="kpi-value">$8,725/wk</div>
+        </div></div>
+    <section class="card">
+            <h2>Executive Summary</h2>
+            <div class="body"><p>At a $145,000 annual subscription ($15,000 one-time onboarding), AegisOSINT AI delivers a Base-Case 3-year NPV of $665,028 (190% ROI, 5.7-month payback at 10% WACC). Even under a 35% haircut (Conservative Case), the investment remains NPV-positive at $288,189 with a 8.0-month payback. Every week of delayed deployment costs Meridian Capital Partners approximately $8,725 in uncaptured run-rate value.</p></div>
+        </section>
+<section class="card">
+            <h2>3-Scenario Sensitivity Model</h2>
+            <div class="body"><table><thead><tr><th>Scenario</th><th>Annual Benefit</th><th>3-Yr Net</th><th>NPV</th><th>IRR</th><th>Payback</th><th>Cost of Delay</th></tr></thead><tbody><tr><td><strong>Conservative</strong></td><td>$294,892</td><td>$397,814</td><td><strong>$288,189</strong></td><td>79.8%</td><td>8.0 mo</td><td>$5,671/wk</td></tr><tr><td><strong>Base</strong></td><td>$453,680</td><td>$854,330</td><td><strong>$665,028</strong></td><td>168.6%</td><td>5.7 mo</td><td>$8,725/wk</td></tr><tr><td><strong>Upside</strong></td><td>$589,784</td><td>$1,245,629</td><td><strong>$988,032</strong></td><td>243.9%</td><td>4.8 mo</td><td>$11,342/wk</td></tr></tbody></table></div>
+        </section>
+<section class="card">
+            <h2>CFO Red-Team Interrogation Pack</h2>
+            <div class="body"><p><strong>Q: Soft labor savings don&#x27;t hit my P&amp;L unless we cut headcount. Does this still pencil out?</strong><br>Even if we discount soft productivity savings by 35% (Conservative Case), NPV is still $288,189 with a 8.0-month payback. Direct hard-dollar offsets (displaced spend + quantified risk avoidance) alone account for $215,000/yr against the $145,000/yr license.</p><p><strong>Q: Why buy this quarter instead of deferring to next fiscal year?</strong><br>Waiting one quarter (13 weeks) forfeits roughly $113,420 in Base-Case value ($73,723 Conservative)—more than 0.8x the quarterly license cost.</p><p><strong>Q: What if onboarding slips and adoption takes longer than promised?</strong><br>The model already bakes in zero value during ramp and discounts cash flows at 10% WACC. We can also tie Year 2 renewal optionality to hitting 90-day adoption benchmarks.</p><p><strong>Q: How did you verify the labor-hours baseline?</strong><br>Labor savings ($238,680/yr Base) are derived strictly from Meridian Capital Partners&#x27;s own discovery metrics rather than vendor industry averages, and every input cell is exposed for Finance audit.</p><p><strong>Q: Can we phase the rollout to cap Year 1 cash outlay?</strong><br>Yes—starting with the highest-ROI business unit caps initial outlay while proving payback within 5.7 months before full-enterprise expansion.</p></div>
+        </section>
+  </div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "account": "Meridian Capital Partners",
+  "seller_product": "AegisOSINT AI",
+  "annual_license_usd": 145000,
+  "implementation_cost_usd": 15000,
+  "discount_rate": 0.10,
+  "ramp_months": 1.5,
+  "value_drivers": {
+    "hours_saved_per_week": 34,
+    "blended_hourly_cost_usd": 135,
+    "displaced_vendor_spend_usd": 68000,
+    "annual_risk_exposure_usd": 420000,
+    "risk_reduction_pct": 0.35,
+    "annual_revenue_lift_usd": 0
+  }
+}

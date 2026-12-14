@@ -1,0 +1,82 @@
+{
+  "account": "Meridian Capital Partners",
+  "seller_product": "AegisOSINT AI",
+  "assumptions": {
+    "annual_license_usd": 145000.0,
+    "implementation_cost_usd": 15000.0,
+    "discount_rate_wacc": 0.1,
+    "ramp_months": 1.5
+  },
+  "value_breakdown_base_usd": {
+    "labor_efficiency": 238680.0,
+    "displaced_vendor_spend": 68000.0,
+    "risk_avoidance": 147000.0,
+    "revenue_lift": 0.0,
+    "total_annual_gross_benefit": 453680.0
+  },
+  "scenarios": [
+    {
+      "scenario": "Conservative",
+      "realization_factor": 0.65,
+      "annual_gross_benefit_usd": 294892.0,
+      "year_1_net_cashflow_usd": 98030.5,
+      "three_year_net_benefit_usd": 397814.5,
+      "npv_usd": 288189.41,
+      "irr_pct": 79.8,
+      "payback_months": 8.0,
+      "three_year_roi_pct": 88.4,
+      "cost_of_delay_per_week_usd": 5671.0,
+      "cost_of_delay_per_month_usd": 24574.33
+    },
+    {
+      "scenario": "Base",
+      "realization_factor": 1.0,
+      "annual_gross_benefit_usd": 453680.0,
+      "year_1_net_cashflow_usd": 236970.0,
+      "three_year_net_benefit_usd": 854330.0,
+      "npv_usd": 665027.57,
+      "irr_pct": 168.6,
+      "payback_months": 5.7,
+      "three_year_roi_pct": 189.9,
+      "cost_of_delay_per_week_usd": 8724.62,
+      "cost_of_delay_per_month_usd": 37806.67
+    },
+    {
+      "scenario": "Upside",
+      "realization_factor": 1.3,
+      "annual_gross_benefit_usd": 589784.0,
+      "year_1_net_cashflow_usd": 356061.0,
+      "three_year_net_benefit_usd": 1245629.0,
+      "npv_usd": 988031.71,
+      "irr_pct": 243.9,
+      "payback_months": 4.8,
+      "three_year_roi_pct": 276.8,
+      "cost_of_delay_per_week_usd": 11342.0,
+      "cost_of_delay_per_month_usd": 49148.67
+    }
+  ],
+  "missing_discovery_questions": [],
+  "executive_summary": "At a $145,000 annual subscription ($15,000 one-time onboarding), AegisOSINT AI delivers a Base-Case 3-year NPV of $665,028 (190% ROI, 5.7-month payback at 10% WACC). Even under a 35% haircut (Conservative Case), the investment remains NPV-positive at $288,189 with a 8.0-month payback. Every week of delayed deployment costs Meridian Capital Partners approximately $8,725 in uncaptured run-rate value.",
+  "cfo_red_team_qa": [
+    {
+      "cfo_question": "Soft labor savings don't hit my P&L unless we cut headcount. Does this still pencil out?",
+      "math_backed_answer": "Even if we discount soft productivity savings by 35% (Conservative Case), NPV is still $288,189 with a 8.0-month payback. Direct hard-dollar offsets (displaced spend + quantified risk avoidance) alone account for $215,000/yr against the $145,000/yr license."
+    },
+    {
+      "cfo_question": "Why buy this quarter instead of deferring to next fiscal year?",
+      "math_backed_answer": "Waiting one quarter (13 weeks) forfeits roughly $113,420 in Base-Case value ($73,723 Conservative)\u2014more than 0.8x the quarterly license cost."
+    },
+    {
+      "cfo_question": "What if onboarding slips and adoption takes longer than promised?",
+      "math_backed_answer": "The model already bakes in zero value during ramp and discounts cash flows at 10% WACC. We can also tie Year 2 renewal optionality to hitting 90-day adoption benchmarks."
+    },
+    {
+      "cfo_question": "How did you verify the labor-hours baseline?",
+      "math_backed_answer": "Labor savings ($238,680/yr Base) are derived strictly from Meridian Capital Partners's own discovery metrics rather than vendor industry averages, and every input cell is exposed for Finance audit."
+    },
+    {
+      "cfo_question": "Can we phase the rollout to cap Year 1 cash outlay?",
+      "math_backed_answer": "Yes\u2014starting with the highest-ROI business unit caps initial outlay while proving payback within 5.7 months before full-enterprise expansion."
+    }
+  ]
+}

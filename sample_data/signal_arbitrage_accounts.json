@@ -1,0 +1,66 @@
+{
+  "seller_product": "AegisOSINT AI",
+  "seller_wedge": "automates executive privacy remediation and continuous compliance monitoring without adding compliance headcount",
+  "accounts": [
+    {
+      "name": "Northstar Credit Partners",
+      "domain": "northstarcredit.com",
+      "vertical": "Private Credit / Hedge Fund",
+      "target_persona": "Chief Compliance Officer / Managing Partner",
+      "raw_signals": ["raised funding", "general hiring"],
+      "public_artifacts": [
+        {
+          "source": "Job Req — Senior Compliance & Risk Associate",
+          "excerpt": "Will manually audit and track executive privacy exposure, data broker listings, and impersonation alerts across 18 portfolio company executives using Excel-based logs."
+        },
+        {
+          "source": "SEC Form ADV Part 2A Filing",
+          "excerpt": "Firm notes heightened cyber threat and regulatory scrutiny around personal data protection during upcoming SEC examination cycles for newly launched Fund IV."
+        }
+      ]
+    },
+    {
+      "name": "Crestview Multifamily Capital",
+      "domain": "crestviewre.com",
+      "vertical": "Institutional CRE / PropTech",
+      "target_persona": "VP of Operations / CFO",
+      "raw_signals": ["press release"],
+      "public_artifacts": [
+        {
+          "source": "Job Req — Revenue Operations Lead",
+          "excerpt": "Seeking builder to replace legacy spreadsheet-driven market comps and manually reconcile 40+ fragmented property data feeds across 22,000 units."
+        },
+        {
+          "source": "Leadership Announcement",
+          "excerpt": "Appointed first Head of Security & IT to modernize siloed data infrastructure ahead of rapid growth and Q1 acquisitions."
+        }
+      ]
+    },
+    {
+      "name": "Vanguardia Law LLP",
+      "domain": "vanguardialaw.com",
+      "vertical": "AmLaw 100 Law Firm",
+      "target_persona": "Chief Information Security Officer",
+      "raw_signals": ["company anniversary"],
+      "public_artifacts": [
+        {
+          "source": "Job Req — Privacy & InfoSec Manager",
+          "excerpt": "Manage partner doxxing response, PII exposure takedowns, and client compliance audit questionnaires across 140 equity partners."
+        }
+      ]
+    },
+    {
+      "name": "Harborline Logistics",
+      "domain": "harborlinelogistics.io",
+      "vertical": "Mid-Market Logistics",
+      "target_persona": "Director of IT",
+      "raw_signals": ["raised funding", "press release"],
+      "public_artifacts": [
+        {
+          "source": "Blog Post",
+          "excerpt": "Celebrating 10 years of regional freight delivery across the Midwest."
+        }
+      ]
+    }
+  ]
+}

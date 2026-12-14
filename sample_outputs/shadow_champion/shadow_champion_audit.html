@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>ShadowChampion Audit — Meridian Capital Partners ($4.2B AUM PE Firm)</title>
+<style>
+  :root {
+    --bg: #0b0f17;
+    --surface: #121826;
+    --border: #232d42;
+    --text: #e6ecf5;
+    --muted: #93a3bc;
+    --accent: #38bdf8;
+    --good: #34d399;
+    --warn: #fbbf24;
+    --risk: #f87171;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 32px 20px 64px;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.55;
+  }
+  .wrap { max-width: 960px; margin: 0 auto; }
+  header { margin-bottom: 24px; border-bottom: 1px solid var(--border); padding-bottom: 18px; }
+  h1 { margin: 0 0 6px; font-size: 28px; letter-spacing: -0.02em; }
+  .subtitle { color: var(--muted); font-size: 14px; }
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin: 20px 0 26px;
+  }
+  .kpi {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 14px 16px;
+  }
+  .kpi-label { font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  .kpi-value { font-size: 22px; font-weight: 700; margin-top: 4px; color: var(--accent); }
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+  }
+  .card h2 { margin: 0 0 12px; font-size: 17px; color: #fff; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; }
+  th, td { text-align: left; padding: 9px 10px; border-bottom: 1px solid var(--border); }
+  th { color: var(--muted); font-weight: 600; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; }
+  pre {
+    white-space: pre-wrap;
+    background: #0d1320;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 13px;
+    line-height: 1.5;
+    color: #dbe7f7;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+  .pill {
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+  }
+  .pill-risk { background: rgba(248,113,113,0.16); color: var(--risk); }
+  .pill-warn { background: rgba(251,191,36,0.16); color: var(--warn); }
+  .pill-good { background: rgba(52,211,153,0.16); color: var(--good); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>ShadowChampion Audit — Meridian Capital Partners ($4.2B AUM PE Firm)</h1>
+      <div class="subtitle">Meridian Capital Partners — Executive Privacy &amp; OSINT Shield · Stage: PROPOSAL · Engine: deterministic-engine</div>
+    </header>
+    <div class="kpis"><div class="kpi">
+            <div class="kpi-label">Fragility Score</div>
+            <div class="kpi-value">100/100</div>
+        </div>
+<div class="kpi">
+            <div class="kpi-label">Risk Tier</div>
+            <div class="kpi-value">CRITICAL SLIPPAGE RISK</div>
+        </div>
+<div class="kpi">
+            <div class="kpi-label">Deal ACV</div>
+            <div class="kpi-value">$145,000</div>
+        </div>
+<div class="kpi">
+            <div class="kpi-label">Missing Veto Roles</div>
+            <div class="kpi-value">3</div>
+        </div></div>
+    <section class="card">
+            <h2>Unengaged Shadow Veto Holders</h2>
+            <div class="body"><table><thead><tr><th>Role</th><th>Weight</th><th>Likely Objection</th><th>Pre-Emption Wedge</th></tr></thead><tbody><tr><td>Economic Buyer (CFO / Managing Partner / VP Finance)</td><td><span class='pill pill-risk'>30</span></td><td>Unclear payback period vs. current headcount/vendor budget and unbudgeted Q-end spend.</td><td>12-month hard-dollar payback model + zero incremental headcount required.</td></tr><tr><td>Legal / Compliance Veto (General Counsel / CCO)</td><td><span class='pill pill-risk'>20</span></td><td>AI liability clauses, DPA redlines, and regulatory audit trail requirements.</td><td>Pre-redlined enterprise DPA + immutable audit log export for regulators.</td></tr><tr><td>Procurement / Vendor Management</td><td><span class='pill pill-risk'>10</span></td><td>Multi-year lock-in, auto-renewal terms, and payment net terms.</td><td>Flexible annual opt-out milestone tied to 90-day adoption KPIs.</td></tr></tbody></table></div>
+        </section>
+<section class="card">
+            <h2>Transcript Red Flags</h2>
+            <div class="body"><ul><li>Champion lacks unilateral sign-off authority; executive approval gate unmapped.</li><li>Unengaged Security/Legal veto gate explicitly mentioned in transcript.</li><li>Budget timing friction detected — requires CFO Cost-of-Inaction business case.</li><li>Incumbent inertia present — political switching cost not yet neutralized.</li><li>Classic &#x27;deck-forwarding trap&#x27; — champion is pitching blind without seller in room.</li></ul></div>
+        </section>
+<section class="card">
+            <h2>Champion-Forwardable Slack Message</h2>
+            <div class="body"><pre>Quick heads-up for Economic Buyer: we&#x27;ve been evaluating AegisOSINT AI to solve our workflow bottleneck (automates executive PII removal across 450+ data brokers and flags impersonation threats in real time). Early numbers show clear ROI against the ~$145,000/yr investment without adding headcount. Before we go further, I&#x27;d love 15 mins with you and their solutions lead next week so you can poke holes in the security/ROI math early rather than at contract time. I put a 1-pager together—want me to drop it here?</pre></div>
+        </section>
+<section class="card">
+            <h2>Champion Internal Executive Memo</h2>
+            <div class="body"><pre># Internal Initiative Brief: AegisOSINT AI Evaluation
+**Prepared by:** Jordan Blake (Director of Operations)  
+**Organization:** Meridian Capital Partners ($4.2B AUM PE Firm)  
+**Estimated Annual Investment:** $145,000
+
+## 1. Why Now (Status Quo Cost)
+Our current manual process creates measurable operational drag and executive exposure. AegisOSINT AI automates executive PII removal across 450+ data brokers and flags impersonation threats in real time, allowing the existing team to absorb growth without incremental headcount.
+
+## 2. Risk &amp; Stakeholder Pre-Emption
+To avoid late-stage surprises, we have already mapped the key cross-functional review gates:
+- **Economic Buyer (CFO / Managing Partner / VP Finance)**: *Expected concern:* Unclear payback period vs. current headcount/vendor budget and unbudgeted Q-end spend.  
+  *Mitigation:* 12-month hard-dollar payback model + zero incremental headcount required.
+- **Legal / Compliance Veto (General Counsel / CCO)**: *Expected concern:* AI liability clauses, DPA redlines, and regulatory audit trail requirements.  
+  *Mitigation:* Pre-redlined enterprise DPA + immutable audit log export for regulators.
+- **Procurement / Vendor Management**: *Expected concern:* Multi-year lock-in, auto-renewal terms, and payment net terms.  
+  *Mitigation:* Flexible annual opt-out milestone tied to 90-day adoption KPIs.
+
+## 3. Proposed Next Step (Low-Friction De-Risk)
+Approve a 15-minute joint review with Finance and InfoSec this week to validate the ROI assumptions and security architecture before any commercial commitment.
+</pre></div>
+        </section>
+  </div>
+</body>
+</html>

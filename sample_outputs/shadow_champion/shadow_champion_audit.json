@@ -1,0 +1,80 @@
+{
+  "deal_name": "Meridian Capital Partners \u2014 Executive Privacy & OSINT Shield",
+  "account": "Meridian Capital Partners ($4.2B AUM PE Firm)",
+  "acv_usd": 145000.0,
+  "stage": "proposal",
+  "fragility_score": 100,
+  "risk_tier": "CRITICAL_SLIPPAGE_RISK",
+  "engaged_count": 2,
+  "active_champion": "Jordan Blake (Director of Operations)",
+  "missing_shadow_blockers": [
+    {
+      "role": "Economic Buyer (CFO / Managing Partner / VP Finance)",
+      "veto_weight": 30,
+      "status": "UNENGAGED_SHADOW_VETO",
+      "typical_objection": "Unclear payback period vs. current headcount/vendor budget and unbudgeted Q-end spend.",
+      "preempt_hook": "12-month hard-dollar payback model + zero incremental headcount required."
+    },
+    {
+      "role": "Legal / Compliance Veto (General Counsel / CCO)",
+      "veto_weight": 20,
+      "status": "UNENGAGED_SHADOW_VETO",
+      "typical_objection": "AI liability clauses, DPA redlines, and regulatory audit trail requirements.",
+      "preempt_hook": "Pre-redlined enterprise DPA + immutable audit log export for regulators."
+    },
+    {
+      "role": "Procurement / Vendor Management",
+      "veto_weight": 10,
+      "status": "UNENGAGED_SHADOW_VETO",
+      "typical_objection": "Multi-year lock-in, auto-renewal terms, and payment net terms.",
+      "preempt_hook": "Flexible annual opt-out milestone tied to 90-day adoption KPIs."
+    }
+  ],
+  "transcript_red_flags": [
+    "Champion lacks unilateral sign-off authority; executive approval gate unmapped.",
+    "Unengaged Security/Legal veto gate explicitly mentioned in transcript.",
+    "Budget timing friction detected \u2014 requires CFO Cost-of-Inaction business case.",
+    "Incumbent inertia present \u2014 political switching cost not yet neutralized.",
+    "Classic 'deck-forwarding trap' \u2014 champion is pitching blind without seller in room."
+  ],
+  "champion_slack_forward": "Quick heads-up for Economic Buyer: we've been evaluating AegisOSINT AI to solve our workflow bottleneck (automates executive PII removal across 450+ data brokers and flags impersonation threats in real time). Early numbers show clear ROI against the ~$145,000/yr investment without adding headcount. Before we go further, I'd love 15 mins with you and their solutions lead next week so you can poke holes in the security/ROI math early rather than at contract time. I put a 1-pager together\u2014want me to drop it here?",
+  "internal_memo_md": "# Internal Initiative Brief: AegisOSINT AI Evaluation\n**Prepared by:** Jordan Blake (Director of Operations)  \n**Organization:** Meridian Capital Partners ($4.2B AUM PE Firm)  \n**Estimated Annual Investment:** $145,000\n\n## 1. Why Now (Status Quo Cost)\nOur current manual process creates measurable operational drag and executive exposure. AegisOSINT AI automates executive PII removal across 450+ data brokers and flags impersonation threats in real time, allowing the existing team to absorb growth without incremental headcount.\n\n## 2. Risk & Stakeholder Pre-Emption\nTo avoid late-stage surprises, we have already mapped the key cross-functional review gates:\n- **Economic Buyer (CFO / Managing Partner / VP Finance)**: *Expected concern:* Unclear payback period vs. current headcount/vendor budget and unbudgeted Q-end spend.  \n  *Mitigation:* 12-month hard-dollar payback model + zero incremental headcount required.\n- **Legal / Compliance Veto (General Counsel / CCO)**: *Expected concern:* AI liability clauses, DPA redlines, and regulatory audit trail requirements.  \n  *Mitigation:* Pre-redlined enterprise DPA + immutable audit log export for regulators.\n- **Procurement / Vendor Management**: *Expected concern:* Multi-year lock-in, auto-renewal terms, and payment net terms.  \n  *Mitigation:* Flexible annual opt-out milestone tied to 90-day adoption KPIs.\n\n## 3. Proposed Next Step (Low-Friction De-Risk)\nApprove a 15-minute joint review with Finance and InfoSec this week to validate the ROI assumptions and security architecture before any commercial commitment.\n",
+  "multithread_intros": [
+    {
+      "target_role": "Economic Buyer (CFO / Managing Partner / VP Finance)",
+      "subject": "Quick 15-min sanity check on AegisOSINT AI (Economic Buyer lens)",
+      "ghostwritten_body": "Hi [Name] \u2014 looping you in early on AegisOSINT AI, which we're reviewing for Meridian Capital Partners ($4.2B AUM PE Firm). Rather than dropping a contract on your desk later, I asked their team to share their 12-month hard-dollar payback model + zero incremental headcount required. upfront. Open to a tight 15-min review Thursday or Friday?"
+    },
+    {
+      "target_role": "Legal / Compliance Veto (General Counsel / CCO)",
+      "subject": "Quick 15-min sanity check on AegisOSINT AI (Legal / Compliance Veto lens)",
+      "ghostwritten_body": "Hi [Name] \u2014 looping you in early on AegisOSINT AI, which we're reviewing for Meridian Capital Partners ($4.2B AUM PE Firm). Rather than dropping a contract on your desk later, I asked their team to share their pre-redlined enterprise dpa + immutable audit log export for regulators. upfront. Open to a tight 15-min review Thursday or Friday?"
+    },
+    {
+      "target_role": "Procurement / Vendor Management",
+      "subject": "Quick 15-min sanity check on AegisOSINT AI (Procurement / Vendor Management lens)",
+      "ghostwritten_body": "Hi [Name] \u2014 looping you in early on AegisOSINT AI, which we're reviewing for Meridian Capital Partners ($4.2B AUM PE Firm). Rather than dropping a contract on your desk later, I asked their team to share their flexible annual opt-out milestone tied to 90-day adoption kpis. upfront. Open to a tight 15-min review Thursday or Friday?"
+    }
+  ],
+  "hubspot_note_payload": {
+    "endpoint": "POST https://api.hubapi.com/crm/v3/objects/notes",
+    "properties": {
+      "hs_timestamp": "1797228773180",
+      "hs_note_body": "<h3>[ShadowChampion] Political Fragility: 100/100 (CRITICAL_SLIPPAGE_RISK)</h3><pre># ShadowChampion Deal Political Audit: Meridian Capital Partners \u2014 Executive Privacy &amp; OSINT Shield\n\n- **Account:** Meridian Capital Partners ($4.2B AUM PE Firm)\n- **ACV:** $145,000 | **Stage:** PROPOSAL\n- **Political Fragility Score:** 100/100 (**CRITICAL_SLIPPAGE_RISK**)\n- **Primary Champion:** Jordan Blake (Director of Operations)\n\n## Missing Shadow Veto Holders\n- **Economic Buyer (CFO / Managing Partner / VP Finance)** (Veto Weight: 30) \u2014 Unclear payback period vs. current headcount/vendor budget and unbudgeted Q-end spend.\n- **Legal / Compliance Veto (General Counsel / CCO)** (Veto Weight: 20) \u2014 AI liability clauses, DPA redlines, and regulatory audit trail requirements.\n- **Procurement / Vendor Management** (Veto Weight: 10) \u2014 Multi-year lock-in, auto-renewal terms, and payment net terms.\n\n## Transcript Political Red Flags\n- Champion lacks unilateral sign-off authority; executive approval gate unmapped.\n- Unengaged Security/Legal veto gate explicitly mentioned in transcript.\n- Budget timing friction detected \u2014 requires CFO Cost-of-Inaction business case.\n- Incumbent inertia present \u2014 political switching cost not yet neutralized.\n- Classic &#x27;deck-forwarding trap&#x27; \u2014 champion is pitching blind without seller in room.\n\n## Champion-Forwardable Slack Message\n```text\nQuick heads-up for Economic Buyer: we&#x27;ve been evaluating AegisOSINT AI to solve our workflow bottleneck (automates executive PII removal across 450+ data brokers and flags impersonation threats in real time). Early numbers show clear ROI against the ~$145,000/yr investment without adding headcount. Before we go further, I&#x27;d love 15 mins with you and their solutions lead next week so you can poke holes in the security/ROI math early rather than at contract time. I put a 1-pager together\u2014want me to drop it here?\n```\n\n## Ghostwritten Multi-Threading Intros\n**To Economic Buyer (CFO / Managing Partner / VP Finance)**\n- *Subject:* Quick 15-min sanity check on AegisOSINT AI (Economic Buyer lens)\n- *Body:* Hi [Name] \u2014 looping you in early on AegisOSINT AI, which we&#x27;re reviewing for Meridian Capital Partners ($4.2B AUM PE Firm). Rather than dropping a contract on your desk later, I asked their team to share their 12-month hard-dollar payback model + zero incremental headcount required. upfront. Open to a tight 15-min review Thursday or Friday?\n\n**To Legal / Compliance Veto (General Counsel / CCO)**\n- *Subject:* Quick 15-min sanity check on AegisOSINT AI (Legal / Compliance Veto lens)\n- *Body:* Hi [Name] \u2014 looping you in early on AegisOSINT AI, which we&#x27;re reviewing for Meridian Capital Partners ($4.2B AUM PE Firm). Rather than dropping a contract on your desk later, I asked their team to share their pre-redlined enterprise dpa + immutable audit log export for regulators. upfront. Open to a tight 15-min review Thursday or Friday?\n\n**To Procurement / Vendor Management**\n- *Subject:* Quick 15-min sanity check on AegisOSINT AI (Procurement / Vendor Management lens)\n- *Body:* Hi [Name] \u2014 looping you in early on AegisOSINT AI, which we&#x27;re reviewing for Meridian Capital Partners ($4.2B AUM PE Firm). Rather than dropping a contract on your desk later, I asked their team to share their flexible annual opt-out milestone tied to 90-day adoption kpis. upfront. Open to a tight 15-min review Thursday or Friday?\n\n## Internal Executive Memo (Champion Voice)\n# Internal Initiative Brief: AegisOSINT AI Evaluation\n**Prepared by:** Jordan Blake (Director of Operations)  \n**Organization:** Meridian Capital</pre>"
+    },
+    "associations": [
+      {
+        "to": {
+          "id": "hs-deal-99412"
+        },
+        "types": [
+          {
+            "associationCategory": "HUBSPOT_DEFINED",
+            "associationTypeId": 214
+          }
+        ]
+      }
+    ]
+  },
+  "llm_provider": "deterministic-engine"
+}
