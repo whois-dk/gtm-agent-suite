@@ -1,5 +1,7 @@
 # GTM Agent Suite — 4 Production-Ready Revenue Agents
 
+[![GTM Agent Suite CI](actions/workflows/ci.yml/badge.svg)](actions/workflows/ci.yml)
+
 Four original, high-leverage AI GTM agents built to solve the exact bottlenecks where B2B SaaS pipeline actually leaks—designed for **Founding AEs, Enterprise AEs, Solutions Engineers, and GTM Engineers** at AI-native startups.
 
 Unlike generic "cold email writers" or "call summarizers," every agent in this suite pairs a **100% deterministic Python scoring/math engine** (zero hallucinated ROI, zero fuzzy CRM math) with a **zero-dependency multi-provider LLM router** (Anthropic Claude, OpenAI, or Google Gemini—plus full offline `--demo` execution).

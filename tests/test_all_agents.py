@@ -1,4 +1,4 @@
-"""End-to-end automated test suite for all 4 GTM agents and deterministic math engines."""
+"""End-to-end automated test suite for all 4 GTM agents, math engines, and webhooks."""
 
 from __future__ import annotations
 
@@ -16,6 +16,7 @@ from gtm_agents.agents import (
 from gtm_agents.agents.deal_math_engine import compute_irr, compute_npv
 from gtm_agents.cli import main as cli_main
 from gtm_agents.core.llm import LLMClient
+from gtm_agents.core.webhooks import push_clay_webhook, push_hubspot_note
 
 SAMPLE_DIR = Path(__file__).resolve().parent.parent / "sample_data"
 
@@ -43,16 +44,13 @@ class TestGTMAgentSuite(unittest.TestCase):
             res = agent.run(data, output_dir=Path(tmp))
             ranked = res["ranked_accounts"]
             self.assertEqual(len(ranked), 4)
-            # Northstar Credit Partners has both Job Req manual audit + SEC Form ADV risk
             self.assertEqual(ranked[0]["account"], "Northstar Credit Partners")
             self.assertGreaterEqual(ranked[0]["arbitrage_score"], 75)
-            # Harborline has only commodity noise
             self.assertEqual(ranked[-1]["account"], "Harborline Logistics")
             self.assertLess(ranked[-1]["arbitrage_score"], 30)
             self.assertTrue((Path(tmp) / "signal_arbitrage_clay_export.csv").exists())
 
     def test_deal_math_engine_deterministic_npv_irr_and_scenarios(self) -> None:
-        # Verify pure NPV & IRR math
         npv = compute_npv(0.10, [-100, 60, 60, 60])
         self.assertAlmostEqual(npv, 49.2111, places=3)
         irr = compute_irr([-100, 60, 60, 60])
@@ -81,9 +79,20 @@ class TestGTMAgentSuite(unittest.TestCase):
             self.assertTrue(top["in_strike_window"])
             self.assertTrue((Path(tmp) / "loss_autopsy_resurrection_queue.csv").exists())
 
+    def test_webhook_dry_run_validation(self) -> None:
+        hs_res = push_hubspot_note({"properties": {"hs_note_body": "test"}}, dry_run=True)
+        self.assertFalse(hs_res.sent)
+        self.assertIn("dry-run", hs_res.message)
+
+        clay_res = push_clay_webhook({"record_count": 2, "records": [{}, {}]}, dry_run=True)
+        self.assertFalse(clay_res.sent)
+        self.assertIn("2 records", clay_res.message)
+
     def test_cli_run_all_end_to_end(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
-            rc = cli_main(["run-all", "--demo", "--provider", "offline", "--output-dir", tmp])
+            rc = cli_main(
+                ["run-all", "--demo", "--provider", "offline", "--push-hubspot", "--push-clay", "--output-dir", tmp]
+            )
             self.assertEqual(rc, 0)
             self.assertTrue((Path(tmp) / "shadow_champion" / "shadow_champion_audit.html").exists())
             self.assertTrue((Path(tmp) / "signal_arbitrage" / "signal_arbitrage_report.html").exists())
